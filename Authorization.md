@@ -3,7 +3,7 @@ Authorization in this project uses the idea of a "role" that has a set of "permi
 
 ## Permissions Structure
 
-Below is a table listing the permissions available in the app and how they're used. To add or remove permissions, please create database migrations for the `role_permission` table and update this documentation. [server/migrations/sql/20191205174533-role-permission-participant.sql](https://github.com/bocoup/threeflows/blob/teacher-moments/server/migrations/sql/20191205174533-role-permission-participant.sql) is a good example of how this works.
+Below is a table listing the permissions available in the app and how they're used. To add or remove permissions, please create database migration for the `role_permission` table and update this documentation. 
 
 | Permission  | Capability |
 | ----------- | ----------- |

@@ -3,7 +3,7 @@
 #### Deploying Staging or Production for the First Time
 - Create an app in Heroku
 - In the "Deploy" menu of your Heroku app, integrate your Github account with Heroku
-- Choose `bocoup/dcss` as your repo and the `main` branch as your branch to manually deploy
+- Choose `mit-teaching-systems-lab/dcss` as your repo and the `main` branch as your branch to manually deploy
 - Click the manual deploy button to get make the latest changes to the `main` live on your app.
 - Create a database for your app
   - In "Resources" select the "Heroku Postgres" add-on and provision a database. This will add "DATABASE_URL" to your env variable in Heroku
