@@ -1,6 +1,6 @@
 ## Project Setup
 
-1. Install [Node.js](https://nodejs.org/en/download/) (version >=10.0.0).
+1. Install [Node.js](https://nodejs.org/en/download/) (version 12.0.0).
 1. Install `yarn` (version >=1.19.x):
   `npm install yarn@latest -g`
 1. Install Dependencies:
